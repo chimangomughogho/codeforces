@@ -1,3 +1,7 @@
+// Programmer  - Chimango Mughogho
+// CodeForces' Program - In Search of an Easy Problem (rated 800)
+// 06 Dec, 2026
+
 // package JAVA;
 
 // import java.util.Scanner;

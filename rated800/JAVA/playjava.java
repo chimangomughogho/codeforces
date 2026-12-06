@@ -1,4 +1,8 @@
 package JAVA;
+// Programmer  - Chimango Mughogho
+// Program - Java practice program
+// 06 Dec, 2026
+
 import java.util.Scanner;
 
 public class playjava {

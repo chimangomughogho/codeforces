@@ -1,3 +1,7 @@
+// Programmer  - Chimango Mughogho
+// CodeForces' Problem - Next Round (rated 800)
+// 06 Dec, 2026
+
 #include <iostream>
 #include <vector>
 using namespace std;

@@ -1,3 +1,7 @@
+// Programmer  - Chimango Mughogho
+// Program - C++ practice program
+// 06 Dec, 2026
+
 #include <iostream>
 using namespace std;
 

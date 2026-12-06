@@ -1,3 +1,7 @@
+// Programmer  - Chimango Mughogho
+// CodeForces' Problem - Anton and Danik (rated 800)
+// 06 Dec, 2026
+
 #include <iostream>
 using namespace std;
 

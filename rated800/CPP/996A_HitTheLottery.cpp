@@ -1,3 +1,7 @@
+// Programmer  - Chimango Mughogho
+// CodeForces' Problem - Hit the Lottery (rated 800)
+// 06 Dec, 2026
+
 #include <iostream>
 using namespace std;
 

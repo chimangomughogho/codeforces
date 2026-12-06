@@ -1,3 +1,7 @@
+// Programmer  - Chimango Mughogho
+// CodeForces' Problem - Boy or Girl (rated 800)
+// 06 Dec, 2026
+
 #include <iostream>
 #include <vector>
 using namespace std;

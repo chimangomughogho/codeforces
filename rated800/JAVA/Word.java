@@ -1,6 +1,6 @@
 package JAVA;
 // Programmer  - Chimango Mughogho
-// CodeForces' Program - Soldier and Banana (rated 800)
+// CodeForces' Program - Word (rated 800)
 // 26 Oct, 2026
  
 
